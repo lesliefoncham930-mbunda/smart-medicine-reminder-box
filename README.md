@@ -1,4 +1,4 @@
-# smart-medicine-reminder-box
+
 # CareBox – Smart Medicine Reminder Box
 
 CareBox is an IoT smart medicine box that helps users take their medicine on time. The final prototype has two medicine drawers. An ESP32-S3 microcontroller controls them and connects to the **Blynk** mobile app, where medicine names and reminder times are set.
